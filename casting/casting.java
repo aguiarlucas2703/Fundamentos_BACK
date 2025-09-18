@@ -21,17 +21,4 @@ public class casting {
         System.out.println(g);
 
         }
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
